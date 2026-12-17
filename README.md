@@ -7,6 +7,10 @@ This repository accompanies the paper:
 > S. Sahu, R. Dutt and A. Acharyya, "Control Strategy for Efficient Utilisation of Regenerative Power through Optimal Load Distribution in Hybrid Energy Storage System," *2021 IEEE International Symposium on Circuits and Systems (ISCAS)*, 2021.
 > DOI: [10.1109/ISCAS51556.2021.9401476](https://doi.org/10.1109/ISCAS51556.2021.9401476) · [IEEE Xplore](https://ieeexplore.ieee.org/document/9401476)
 
+![Poster preview](docs/poster-preview.png)
+
+The ISCAS 2021 poster is in [`docs/ISCAS-2021-poster.pdf`](docs/ISCAS-2021-poster.pdf). It has the circuit diagrams, the cascaded control blocks and all the simulation plots.
+
 ## What this project is
 
 An EV battery gives high energy density, and a supercapacitor (SC) gives high power density. Together they form a hybrid energy storage system. The SC supplies acceleration peaks and captures regenerative braking energy, so the battery sees lower discharge currents, which helps its health and life.
@@ -57,13 +61,16 @@ The SC reference voltage `Vref` depends on vehicle speed. At higher speed `Vref`
 - The SC supplies peak power in the proposed design. In the state-of-the-art parallel topology it fails to.
 - Converter current is kept below 60 A. Regenerative charging current into the battery is limited to 1.2 A.
 
-See the paper for the figures (power split, SC voltage, battery currents and SOC comparison).
+The poster and the paper have the figures: power split between battery and SC, SC voltage, battery currents and the SOC comparison.
 
 ## Repository contents
 
 ```
 README.md
 CITATION.cff
+docs/
+  ISCAS-2021-poster.pdf   conference poster
+  poster-preview.png      preview image used in this README
 matlab/
   vref_lookup.m      speed-dependent SC reference voltage (from the paper)
 ```
