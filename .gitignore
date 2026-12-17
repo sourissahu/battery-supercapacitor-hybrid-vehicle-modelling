@@ -1,0 +1,16 @@
+# MATLAB / Simulink generated files
+*.asv
+*.autosave
+*.slxc
+slprj/
+*.mexa64
+*.mexw64
+*.mexmaci64
+*.mex*
+*.m~
+# Simulink cache and code generation
+*_grt_rtw/
+*_ert_rtw/
+# OS files
+.DS_Store
+Thumbs.db

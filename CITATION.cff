@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "Battery-Supercapacitor Hybrid Vehicle Modelling"
+type: software
+authors:
+  - family-names: Sahu
+    given-names: Souris
+  - family-names: Dutt
+    given-names: Rashi
+  - family-names: Acharyya
+    given-names: Amit
+repository-code: "https://github.com/sourissahu/battery-supercapacitor-hybrid-vehicle-modelling"
+preferred-citation:
+  type: conference-paper
+  title: "Control Strategy for Efficient Utilisation of Regenerative Power through Optimal Load Distribution in Hybrid Energy Storage System"
+  authors:
+    - family-names: Sahu
+      given-names: Souris
+    - family-names: Dutt
+      given-names: Rashi
+    - family-names: Acharyya
+      given-names: Amit
+  collection-title: "2021 IEEE International Symposium on Circuits and Systems (ISCAS)"
+  year: 2021
+  doi: "10.1109/ISCAS51556.2021.9401476"
